@@ -1,15 +1,37 @@
-# Abnormal Behaviors Project
+# People's Abnormal Behaviour Prediction
+This project uses Machine Learning techniques to classify data into two categories: Normal Behaviour and Abnormal Behaviour. It explores different classification and clustering algorithms to analyze and predict behaviour patterns.
 
-This is a website made with Python and Django. 
-This website helps to find and manage abnormal behaviors.
+# Features
+- Classifies data into Normal and Abnormal categories.
+- Implements multiple Machine Learning algorithms.
+- Compares model performance.
+- Applies K-Means clustering for grouping data.
+- Evaluates models using accuracy, classification reports and confusion matrices.
 
-## What this website can do?
-- New user can create account and login
-- Admin can see all users
-- User can upload photos / media
-- Admin can check and manage everything
+# Algorithms Used
+- Linear SVM
+- Decision Tree
+- Random Forest
+- K-Nearest Neighbors (KNN)
+- K-Means Clustering
+- Principal Component Analysis (PCA)
 
-## What is used in this project?
-- Python and Django for website
-- HTML, CSS, JavaScript for design
-- SQLite for database
+# Technologies Used
+- Python
+- Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+
+# Dataset
+The project uses 1,000 samples with five numerical input features and two output classes:
+- Normal (0)
+- Abnormal (1)
+
+# Model Evaluation
+- Accuracy Score
+- Classification Report
+- Confusion Matrix
+
+
+
